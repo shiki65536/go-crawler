@@ -1,0 +1,25 @@
+# MacOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Common language dependencies
+node_modules/
+vendor/
+__pycache__/
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# developer's note
+DEV.md
