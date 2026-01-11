@@ -1,0 +1,26 @@
+# Git
+
+.git
+.gitignore
+
+# Documentation
+
+README.md
+\*.md
+
+# IDE
+
+.vscode
+.idea
+
+# OS
+
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+
+_.exe
+_.test
+server
+DEV.md

@@ -3,6 +3,7 @@ package main
 import (
 	"log"
 	"net/http"
+	"os"
 	"time"
 
 	"go-crawler/internal/api"
@@ -29,6 +30,13 @@ func main() {
 	mux.HandleFunc("/api/articles", handler.GetArticles)
 	mux.HandleFunc("/api/stats", handler.GetStats)
 
-	log.Println("Server starting on http://localhost:8080")
-	log.Fatal(http.ListenAndServe(":8080", mux))
+	// Get port from environment variable (Render requirement)
+	port := os.Getenv("PORT")
+	if port == "" {
+		port = "8080"
+	}
+
+	addr := ":" + port
+	log.Printf("Server starting on %s", addr)
+	log.Fatal(http.ListenAndServe(addr, mux))
 }
